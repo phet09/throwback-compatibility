@@ -1,0 +1,45 @@
+name: Game report
+description: Report an old iPhone or iPad game that has a problem on iOS 10
+title: "[Game] "
+labels: ["game-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One report per game and version, please. Check the list first to see whether it is already reported.
+  - type: input
+    id: app
+    attributes:
+      label: App name
+      placeholder: Midnight Bowling
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Package (bundle ID)
+      placeholder: com.gameloft.MidnightBowling
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.1.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device type
+      options:
+        - iPhone
+        - iPad
+        - iPhone and iPad
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What goes wrong
+      description: When it happens, what you see, and whether it happens every time.
+    validations:
+      required: true
